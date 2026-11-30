@@ -1,0 +1,6 @@
+{
+  "name": "AllergoMed — Allergologiya va Immunologiya Markazi",
+  "description": "Zamonaviy allergologiya, molekulyar diagnostika, interaktiv allergenlar qidiruvi va ASIT davolash markazi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
