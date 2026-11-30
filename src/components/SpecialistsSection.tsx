@@ -24,7 +24,7 @@ export function SpecialistsSection({ onSelectSpecialist }: SpecialistsSectionPro
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           {SPECIALISTS.map((doc, idx) => (
             <motion.article
               key={doc.id}
@@ -32,9 +32,9 @@ export function SpecialistsSection({ onSelectSpecialist }: SpecialistsSectionPro
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
-              className="bg-[#F8FBFD] border border-slate-200 rounded-3xl overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch"
+              className="bg-[#F8FBFD] border border-slate-200 rounded-3xl overflow-hidden flex flex-col justify-between"
             >
-              <div className="sm:col-span-5 aspect-[3/4] sm:aspect-auto bg-slate-100 overflow-hidden">
+              <div className="aspect-[4/4] bg-slate-100 overflow-hidden">
                 <ResilientImage
                   src={doc.image}
                   alt={doc.name}
@@ -43,12 +43,12 @@ export function SpecialistsSection({ onSelectSpecialist }: SpecialistsSectionPro
                 />
               </div>
 
-              <div className="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+              <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
                   <p className="text-xs text-slate-500 mb-2">
                     {doc.experience} · {doc.degree}
                   </p>
-                  <h3 className="font-display text-2xl font-bold text-slate-900">
+                  <h3 className="font-display text-xl sm:text-2xl font-bold text-slate-900">
                     {doc.name}
                   </h3>
                   <p className="mt-1 text-sm font-medium text-teal-700">{doc.role}</p>
@@ -73,7 +73,7 @@ export function SpecialistsSection({ onSelectSpecialist }: SpecialistsSectionPro
                   <button
                     type="button"
                     onClick={() => onSelectSpecialist(doc.name)}
-                    className="w-full sm:w-auto px-5 py-2.5 text-sm font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-xl transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
+                    className="w-full px-5 py-2.5 text-sm font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-xl transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     <CalendarCheck2 className="w-4 h-4" />
                     <span>Qabuliga yozilish</span>

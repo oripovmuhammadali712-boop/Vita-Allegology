@@ -669,6 +669,17 @@ export const SPECIALISTS: SpecialistProfile[] = [
     schedule: 'Du – Jum, 08:30 – 16:30',
     image: '/src/assets/images/doctor_specialist_two_1796048780477.jpg',
   },
+  {
+    id: 'aribova-noila',
+    name: 'Aribova Noila',
+    role: 'Allergolog-immunolog shifokor',
+    experience: '8 yillik klinik tajriba',
+    degree: 'Klinik allergologiya mutaxassisi',
+    focus: ['Respirator allergiyalar', 'Teri prik-testlari', 'Mavsumiy pollinoz nazorati'],
+    languages: 'O‘zbek · Rus',
+    schedule: 'Du – Sha, 09:00 – 17:30',
+    image: '/assets/aistudio/image_354d99d7.png',
+  },
 ];
 
 export const SYMPTOM_MATCHER_OPTIONS = [

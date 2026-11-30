@@ -217,7 +217,6 @@ export function AppointmentSection({
                           {doc.name}
                         </option>
                       ))}
-                      <option value="Aribova Noila">Aribova Noila</option>
                       <option value="Laboratoriya (ALEX2 / Prick-test)">
                         Laboratoriya (ALEX2 / Prick-test)
                       </option>
